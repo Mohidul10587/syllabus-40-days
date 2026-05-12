@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ওয়েব ডেভেলপমেন্ট সিলেবাস</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'SolaimanLipi', 'Kalpurush', Arial, sans-serif; background: #f0f4f8; color: #1a202c; }
+
+    header {
+      background: linear-gradient(135deg, #1a365d, #2b6cb0);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    header p { font-size: 1rem; opacity: 0.85; }
+
+    .container { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+
+    .semester {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      margin-bottom: 36px;
+      overflow: hidden;
+    }
+
+    .semester-header {
+      padding: 18px 28px;
+      color: white;
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .sem-1 .semester-header { background: #2b6cb0; }
+    .sem-2 .semester-header { background: #276749; }
+    .sem-3 .semester-header { background: #744210; }
+    .sem-4 .semester-header { background: #553c9a; }
+
+    .semester-header .badge {
+      background: rgba(255,255,255,0.25);
+      border-radius: 20px;
+      padding: 3px 14px;
+      font-size: 0.85rem;
+    }
+
+    table { width: 100%; border-collapse: collapse; }
+    thead tr { background: #edf2f7; }
+    thead th { padding: 12px 20px; text-align: left; font-size: 0.9rem; color: #4a5568; }
+    tbody tr { border-bottom: 1px solid #e2e8f0; transition: background 0.15s; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:hover { background: #f7fafc; }
+    td { padding: 13px 20px; font-size: 0.95rem; }
+    td:first-child { width: 90px; font-weight: bold; color: #718096; }
+    td:nth-child(2) { font-weight: 600; color: #2d3748; }
+    td:nth-child(3) { color: #4a5568; font-size: 0.9rem; }
+
+    .tag {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .tag-html  { background: #fff3cd; color: #856404; }
+    .tag-css   { background: #d1ecf1; color: #0c5460; }
+    .tag-js    { background: #d4edda; color: #155724; }
+    .tag-ts    { background: #dbeafe; color: #1e3a8a; }
+    .tag-react { background: #cce5ff; color: #004085; }
+    .tag-next  { background: #e2e8f0; color: #1a202c; }
+    .tag-node  { background: #e2d9f3; color: #4a235a; }
+    .tag-db    { background: #f8d7da; color: #721c24; }
+    .tag-pro   { background: #fde8d8; color: #7b341e; }
+    .tag-ai    { background: #fce7f3; color: #831843; }
+
+    footer { text-align: center; padding: 30px; color: #718096; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌐 ওয়েব ডেভেলপমেন্ট কোর্স সিলেবাস</h1>
+  <p>মোট ৪০টি ক্লাস &nbsp;|&nbsp; ৪টি সেমিস্টার &nbsp;|&nbsp; প্রতি সেমিস্টারে ১০টি ক্লাস</p>
+</header>
+
+<div class="container">
+
+  <!-- SEMESTER 1 -->
+  <div class="semester sem-1">
+    <div class="semester-header">
+      📘 সেমিস্টার ১ — HTML, CSS ও JavaScript পরিচিতি
+      <span class="badge">ক্লাস ১–১০</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>ক্লাস</th><th>বিষয়</th><th>বিস্তারিত</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ক্লাস ১</td><td>ওয়েব পরিচিতি, HTML বেসিক ও Kiro পরিচিতি</td><td><span class="tag tag-html">HTML</span> ইন্টারনেট কীভাবে কাজ করে; DOCTYPE, html, head, body; <span class="tag tag-ai">AI</span> Amazon Kiro কী, ইনস্টল ও সেটআপ, Kiro-তে প্রথম prompt দিয়ে HTML পেজ তৈরি করা, AI-এর সাথে কাজ করার মানসিকতা</td></tr>
+        <tr><td>ক্লাস ২</td><td>HTML টেক্সট, লিংক ও মিডিয়া</td><td><span class="tag tag-html">HTML</span> a, strong, em, ul/ol, img, table, colspan; <span class="tag tag-ai">AI</span> Kiro-কে বলে HTML structure তৈরি করানো ও নিজে বোঝা</td></tr>
+        <tr><td>ক্লাস ৩</td><td>HTML ফর্ম ও সিমান্টিক ট্যাগ</td><td><span class="tag tag-html">HTML</span> form, input, button, select, textarea; header, nav, main, footer, section</td></tr>
+        <tr><td>ক্লাস ৪</td><td>CSS পরিচিতি ও বক্স মডেল</td><td><span class="tag tag-css">CSS</span> সিলেক্টর, color, font, margin, padding, border, box-sizing; <span class="tag tag-ai">AI</span> Kiro-কে CSS লিখতে বলা ও কোড বুঝে নিজে এডিট করা</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ৫</td><td>🏗️ মিড প্রজেক্ট</td><td><span class="tag tag-html">HTML</span><span class="tag tag-css">CSS</span> প্রজেক্ট ১: নিজে তৈরি করতে হবে — একটি রেসপন্সিভ ল্যান্ডিং পেজ</td></tr>
+        <tr><td>ক্লাস ৬</td><td>CSS Flexbox ও রেসপন্সিভ</td><td><span class="tag tag-css">CSS</span> display:flex, justify-content, align-items, media query, viewport</td></tr>
+        <tr><td>ক্লাস ৭</td><td>JavaScript পরিচিতি ও ভেরিয়েবল</td><td><span class="tag tag-js">JS</span> JS কী, script ট্যাগ, var/let/const, ডেটা টাইপ, console.log</td></tr>
+        <tr><td>ক্লাস ৮</td><td>অপারেটর, কন্ডিশন ও লুপ</td><td><span class="tag tag-js">JS</span> arithmetic, comparison, if/else, switch, for, while</td></tr>
+        <tr><td>ক্লাস ৯</td><td>ফাংশন, অ্যারে ও DOM পরিচিতি</td><td><span class="tag tag-js">JS</span> function, arrow function, array, forEach; querySelector, innerHTML, addEventListener</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ১০</td><td>🏗️ সেমিস্টার প্রজেক্ট</td><td><span class="tag tag-html">HTML</span><span class="tag tag-css">CSS</span><span class="tag tag-js">JS</span> প্রজেক্ট ২: নিজে তৈরি করতে হবে — ইন্টারেক্টিভ পার্সোনাল প্রোফাইল পেজ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SEMESTER 2 -->
+  <div class="semester sem-2">
+    <div class="semester-header">
+      📗 সেমিস্টার ২ — Next.js এর সাথে TypeScript ও React পরিচিতি
+      <span class="badge">ক্লাস ১১–২০</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>ক্লাস</th><th>বিষয়</th><th>বিস্তারিত</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ক্লাস ১১</td><td>Next.js পরিচিতি ও সেটআপ</td><td><span class="tag tag-next">Next.js</span> Next.js কী, create-next-app, ফোল্ডার স্ট্রাকচার, প্রথম পেজ রান; <span class="tag tag-ai">AI</span> Kiro দিয়ে Next.js প্রজেক্ট scaffold করা</td></tr>
+        <tr><td>ক্লাস ১২</td><td>TypeScript বেসিক</td><td><span class="tag tag-ts">TS</span> TypeScript কী, type, interface, string/number/boolean, any vs unknown; <span class="tag tag-ai">AI</span> Kiro-কে দিয়ে TypeScript type লেখানো ও বোঝা</td></tr>
+        <tr><td>ক্লাস ১৩</td><td>React কম্পোনেন্ট ও JSX</td><td><span class="tag tag-react">React</span> functional component, JSX সিনট্যাক্স, props, TypeScript দিয়ে props টাইপ</td></tr>
+        <tr><td>ক্লাস ১৪</td><td>Next.js রাউটিং ও React State</td><td><span class="tag tag-next">Next.js</span> App Router, page.tsx, layout.tsx, dynamic route; <span class="tag tag-react">React</span> useState, controlled form</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ১৫</td><td>🏗️ মিড প্রজেক্ট</td><td><span class="tag tag-next">Next.js</span><span class="tag tag-ts">TS</span> প্রজেক্ট ১: নিজে তৈরি করতে হবে — Next.js + TypeScript দিয়ে মাল্টি-পেজ ব্লগ সাইট</td></tr>
+        <tr><td>ক্লাস ১৬</td><td>Server ও Client কম্পোনেন্ট</td><td><span class="tag tag-next">Next.js</span> "use client" কখন লাগে, Server Component এ async data fetch</td></tr>
+        <tr><td>ক্লাস ১৭</td><td>React useEffect ও Fetch</td><td><span class="tag tag-react">React</span> useEffect, dependency array, fetch() দিয়ে API থেকে ডেটা আনা</td></tr>
+        <tr><td>ক্লাস ১৮</td><td>Next.js API Route</td><td><span class="tag tag-next">Next.js</span> route.ts দিয়ে GET/POST API তৈরি, Request ও Response টাইপ</td></tr>
+        <tr><td>ক্লাস ১৯</td><td>Tailwind CSS ও UI</td><td><span class="tag tag-css">CSS</span> Tailwind ইনস্টল, utility class, responsive prefix, dark mode; <span class="tag tag-ai">AI</span> Kiro-কে UI design prompt দিয়ে Tailwind কম্পোনেন্ট বানানো</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ২০</td><td>🏗️ সেমিস্টার প্রজেক্ট</td><td><span class="tag tag-next">Next.js</span> প্রজেক্ট ২: নিজে তৈরি করতে হবে — Next.js + TypeScript + Tailwind দিয়ে প্রোডাক্ট লিস্টিং সাইট</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SEMESTER 3 -->
+  <div class="semester sem-3">
+    <div class="semester-header">
+      📙 সেমিস্টার ৩ — Next.js Advanced, React ও TypeScript গভীরে
+      <span class="badge">ক্লাস ২১–৩০</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>ক্লাস</th><th>বিষয়</th><th>বিস্তারিত</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ক্লাস ২১</td><td>TypeScript Advanced</td><td><span class="tag tag-ts">TS</span> union, intersection, generics, utility types (Partial, Pick, Omit)</td></tr>
+        <tr><td>ক্লাস ২২</td><td>React Context ও Global State</td><td><span class="tag tag-react">React</span> createContext, useContext, Provider; Zustand দিয়ে সহজ state management</td></tr>
+        <tr><td>ক্লাস ২৩</td><td>React Custom Hook ও SWR</td><td><span class="tag tag-react">React</span> custom hook তৈরি, useSWR হুক, cache, revalidation; <span class="tag tag-ai">AI</span> Kiro দিয়ে hook generate করানো</td></tr>
+        <tr><td>ক্লাস ২৪</td><td>Next.js Middleware ও Auth</td><td><span class="tag tag-next">Next.js</span> middleware.ts, NextAuth.js দিয়ে লগইন, session, protected route; <span class="tag tag-ai">AI</span> Kiro দিয়ে auth flow তৈরি</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ২৫</td><td>🏗️ মিড প্রজেক্ট</td><td><span class="tag tag-next">Next.js</span> প্রজেক্ট ১: নিজে তৈরি করতে হবে — Auth সহ Next.js ড্যাশবোর্ড অ্যাপ</td></tr>
+        <tr><td>ক্লাস ২৬</td><td>Next.js Server Action ও SEO</td><td><span class="tag tag-next">Next.js</span> "use server", form action, revalidatePath; next/image, metadata API</td></tr>
+        <tr><td>ক্লাস ২৭</td><td>Next.js SSR, SSG ও ISR</td><td><span class="tag tag-next">Next.js</span> Static vs Dynamic rendering, generateStaticParams, revalidate</td></tr>
+        <tr><td>ক্লাস ২৮</td><td>Error Handling ও Loading UI</td><td><span class="tag tag-next">Next.js</span> error.tsx, loading.tsx, Suspense, ErrorBoundary</td></tr>
+        <tr><td>ক্লাস ২৯</td><td>AI দিয়ে প্রজেক্ট বানানো</td><td><span class="tag tag-ai">AI</span> Amazon Kiro দিয়ে requirement → spec → task → code তৈরির পুরো workflow; কম্পোনেন্ট, API, bug fix সবকিছুতে Kiro; AI-generated কোড review করার দক্ষতা</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ৩০</td><td>🏗️ সেমিস্টার প্রজেক্ট</td><td><span class="tag tag-next">Next.js</span> প্রজেক্ট ২: নিজে তৈরি করতে হবে — Next.js Full-Stack অ্যাপ (Auth + Server Action + DB)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SEMESTER 4 -->
+  <div class="semester sem-4">
+    <div class="semester-header">
+      📕 সেমিস্টার ৪ — Node.js, AI Integration ও ডিপ্লয়মেন্ট
+      <span class="badge">ক্লাস ৩১–৪০</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>ক্লাস</th><th>বিষয়</th><th>বিস্তারিত</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ক্লাস ৩১</td><td>Node.js পরিচিতি</td><td><span class="tag tag-node">Node</span> Node.js কী, npm, package.json, module system; <span class="tag tag-ai">AI</span> Kiro দিয়ে Node প্রজেক্ট সেটআপ করা</td></tr>
+        <tr><td>ক্লাস ৩২</td><td>Express.js ও REST API</td><td><span class="tag tag-node">Node</span> Express ইনস্টল, GET/POST/PUT/DELETE রাউট, req, res; <span class="tag tag-ai">AI</span> Kiro দিয়ে CRUD API generate করানো</td></tr>
+        <tr><td>ক্লাস ৩৩</td><td>MongoDB ও Mongoose</td><td><span class="tag tag-db">DB</span> NoSQL ধারণা, MongoDB Atlas, Schema, Model, find, save, updateOne; <span class="tag tag-ai">AI</span> Kiro দিয়ে Schema তৈরি</td></tr>
+        <tr><td>ক্লাস ৩৪</td><td>Authentication — JWT</td><td><span class="tag tag-node">Node</span> bcrypt দিয়ে পাসওয়ার্ড হ্যাশ, JWT টোকেন তৈরি ও যাচাই; <span class="tag tag-ai">AI</span> Kiro দিয়ে auth system ও security review</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ৩৫</td><td>🏗️ মিড প্রজেক্ট</td><td><span class="tag tag-node">Node</span><span class="tag tag-db">DB</span> প্রজেক্ট ১: নিজে তৈরি করতে হবে — লগইন সহ REST API backend ও Postman দিয়ে টেস্ট</td></tr>
+        <tr><td>ক্লাস ৩৬</td><td>AI API পরিচিতি</td><td><span class="tag tag-ai">AI</span> OpenAI / Gemini API কী, API key সেটআপ, REST দিয়ে AI কল, response হ্যান্ডল; Kiro দিয়ে integration কোড লেখা</td></tr>
+        <tr><td>ক্লাস ৩৭</td><td>AI ফিচার অ্যাপে যোগ করা</td><td><span class="tag tag-ai">AI</span> Vercel AI SDK, useChat হুক, chatbot UI, streaming response; Kiro দিয়ে পুরো AI ফিচার generate ও কাস্টমাইজ</td></tr>
+        <tr><td>ক্লাস ৩৮</td><td>Next.js + Backend সংযোগ</td><td><span class="tag tag-next">Next.js</span><span class="tag tag-node">Node</span> CORS সেটআপ, .env ফাইল, frontend থেকে backend API কল</td></tr>
+        <tr><td>ক্লাস ৩৯</td><td>ডিপ্লয়মেন্ট</td><td><span class="tag tag-pro">Deploy</span> Vercel (frontend), Render (backend), MongoDB Atlas; <span class="tag tag-ai">AI</span> Kiro দিয়ে deployment config ও CI/CD সেটআপ</td></tr>
+        <tr style="background:#fffbeb"><td>ক্লাস ৪০</td><td>🏗️ ফাইনাল প্রজেক্ট</td><td><span class="tag tag-pro">Project</span> প্রজেক্ট ২: নিজে তৈরি করতে হবে — ফুল-স্ট্যাক AI অ্যাপ (লগইন + CRUD + AI ফিচার + deploy)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<footer>
+  <p>© ২০২৬ ওয়েব ডেভেলপমেন্ট কোর্স &nbsp;|&nbsp; মোট ৪০টি ক্লাস &nbsp;|&nbsp; ৪টি সেমিস্টার &nbsp;|&nbsp; মোট ৮টি প্রজেক্ট</p>
+</footer>
+
+</body>
+</html>
